@@ -1,0 +1,56 @@
+.header__btn:hover {
+    transform: scale(1.07);
+    color: #ee8313;
+    background: #fff;
+}
+
+.header__link:hover {
+    transform: scale(1.07);
+    color: #ee8313;
+    transform: translateY(-3px);
+}
+
+.welcome__img-wrapper::before {
+    content: "";
+
+    position: absolute;
+    left: 310px;
+    top: 70px;
+    z-index: -5;
+
+    width: 170px;
+    height: 170px;
+
+    border-radius: 100%;
+    background: #ee8313;
+    filter: blur(100.5px); 
+}
+
+.link:hover {
+    transform: scale(1.07);
+    color: #ee8313;
+    background: #fff;
+}
+
+.link__btn:hover {
+    transform: scale(1.07);
+}
+
+.card__img:hover {
+    transform: translateY(-5px);
+}
+
+.card__discover:hover {
+    transform: scale(1.07);
+}
+
+.popular__btn:hover {
+    transform: scale(1.07);
+    color: #ee8313;
+}
+
+.footer__nav-link:hover {
+    transform: scale(1.07);
+    color: #ee8313;
+    transform: translateX(5px);
+}
